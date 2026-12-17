@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010707-AA6E-SimonovitsAsymptoticTriangleThresholdByVertexDeletion",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "07acd067e8ed9b99c78c2f9a9c709a3e7a7247765476d9a9fd97b66b18a0b243",
+      "source": {
+        "revision": "4af877d150c835a284e84c2879475c3017267239",
+        "path": "README.md",
+        "sha256": "fb1b2a4f3745d4cadcede9171cd2860f3ef03c1625daf117cc260d272764ad27",
+        "authors": [
+          "Miklós Simonovits"
+        ],
+        "locator": "Simonovits, 1974, application (C), Theorem 2.7 and equation (9), printed page 358. Thesis reference 13 is on page 376.",
+        "prior_credit": "Simonovits attributes the theorem to his doctoral thesis. The published statement is for the maximum triangle-free edge count. Adding one for all sufficiently large orders gives the forcing-threshold version with the same bounded-error term."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each fixed positive integer $r$, let $g(r)$ be the largest integer $m$ such that deleting vertices from any finite triangle-free graph $G$ with $\\chi(G)\\ge r$ to obtain a bipartite induced subgraph always requires at least $m$ deletions. Graphs of every finite order are considered in this definition.\n\nSimonovits’s reduction gives\n$$f_r(n)=\\frac{n^2}{4}-\\frac{g(r)n}{2}+O_r(1)\\qquad(n\\to\\infty).$$\nFor each fixed $r$, the absolute difference between the threshold and the two displayed polynomial terms is bounded by a constant depending on $r$ for all sufficiently large $n$.",
+          "title": "Simonovits’s asymptotic triangle-forcing threshold via bipartite vertex deletion",
+          "value": "Fix the coefficient by a single extremum over bipartizing deletions and state the bounded error with its dependence on the chromatic parameter."
+        },
+        "zh": {
+          "statement": "对每个固定的正整数 $r$，定义 $g(r)$ 为满足下述条件的最大整数 $m$。任取色数 $\\chi(G)\\ge r$ 的有限无三角形图 $G$，若删去若干顶点使剩下的诱导子图成为二分图，则至少要删去 $m$ 个顶点。定义中的图可取任意有限阶数。\n\nSimonovits 的化归给出\n$$f_r(n)=\\frac{n^2}{4}-\\frac{g(r)n}{2}+O_r(1)\\qquad(n\\to\\infty).$$\n对每个固定的 $r$，当 $n$ 充分大时，阈值与所列两项之和的绝对差有一个只依赖于 $r$ 的上界。",
+          "title": "Simonovits 用删点得到二分图的参数刻画三角形阈值的渐近式",
+          "value": "用删点使图成为二分图的极值定义固定一次项系数，并明确有界误差只依赖色数参数。"
+        }
+      }
+    }
+  }
 }
